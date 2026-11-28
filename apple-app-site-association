@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "35KV4NZZP4.com.fusionnexis.NexisHealth",
+        "paths": ["/wechat", "/wechat/*"]
+      }
+    ]
+  }
+}
